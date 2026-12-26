@@ -10,11 +10,11 @@
 <Title>Project info 1</Title>
 <Notes/>
 <Constant><Name>Experiment Date</Name><Value>2026-12-16</Value></Constant>
-<Constant><Name>实验 ID</Name><Value/></Constant>
-<Constant><Name>笔记本 ID</Name><Value/></Constant>
-<Constant><Name>项目</Name><Value/></Constant>
-<Constant><Name>实验者</Name><Value/></Constant>
-<Constant><Name>协议</Name><Value/></Constant>
+<Constant><Name>Experiment ID</Name><Value/></Constant>
+<Constant><Name>Notebook ID</Name><Value/></Constant>
+<Constant><Name>Project</Name><Value/></Constant>
+<Constant><Name>Experimenter</Name><Value/></Constant>
+<Constant><Name>Protocol</Name><Value/></Constant>
 </Info>
 
 <TableSequence>

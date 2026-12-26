@@ -5,7 +5,7 @@ project and returns
 
 - `pages`: every page of the new results sheet as CSV text. The first page is the main result; multiple comparisons after ANOVA, numbers
   at risk, curve coordinates (shortened; the whole text is in `csv`) and so on are on the next ones.
-- `report`: methods, results and figure legend in English and Chinese. **Show it in your answer** (form and rules: topic `reporting`).
+- `report`: methods, results and figure legend in English by default, or in Chinese or both languages as configured. **Show it in your answer** (form and rules: topic `reporting`).
 - `results`: the first page of each results sheet.
 
 1. `add_analysis(project, "t_tests", describe=true)` lists the tabs, controls and choices and changes nothing.

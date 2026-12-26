@@ -12,7 +12,7 @@ const CHECK = 'import sys; print(sys.version_info >= (3, 10)); print(sys.executa
 export function findServer() {
   const server = process.env.GP_SERVER || join(HERE, '..', 'graphpad-lab', 'graphpad_mcp.py')
   if (!existsSync(server)) {
-    const error = new Error(`The bridge server is missing: ${server}. Install the plugin from the downloaded PrismMCP folder (graphpad-portable\\graphpad-plugin), not on its own. / 找不到服务器 ${server}：请从下载的完整 PrismMCP 文件夹里安装插件（graphpad-portable\\graphpad-plugin），不要单独复制插件文件夹。`)
+    const error = new Error(`The bridge server is missing: ${server}. Install the plugin from the downloaded PrismMCP folder (graphpad-portable\\graphpad-plugin), not on its own.`)
     error.code = 'no-server'
     throw error
   }
@@ -56,7 +56,7 @@ export function findPython({ fresh = false } = {}) {
   if (process.env.GP_PYTHON) {
     const found = probe(process.env.GP_PYTHON)
     if (found && !found.old) return found
-    const error = new Error(`GP_PYTHON does not name Python 3.10 or newer: ${process.env.GP_PYTHON} / GP_PYTHON 指向的不是 Python 3.10 或更新版本`)
+    const error = new Error(`GP_PYTHON does not name Python 3.10 or newer: ${process.env.GP_PYTHON}`)
     error.code = 'bad-python'
     throw error
   }
@@ -77,8 +77,8 @@ export function findPython({ fresh = false } = {}) {
     old ??= found
   }
   const error = old
-    ? new Error(`Python ${old.version} is too old (${old.exe}); install Python 3.10 or newer from python.org and restart DSH. / Python ${old.version} 版本太旧，请从 python.org 安装 3.10 或更新版本，然后重启 DSH。`)
-    : new Error('Python 3.10 or newer was not found. Install it from python.org (tick "Add python.exe to PATH") and restart DSH. / 没有找到 Python 3.10 或更新版本：请从 python.org 安装（勾选 "Add python.exe to PATH"），然后重启 DSH。')
+    ? new Error(`Python ${old.version} is too old (${old.exe}); install Python 3.10 or newer from python.org and restart DSH.`)
+    : new Error('Python 3.10 or newer was not found. Install it from python.org (tick "Add python.exe to PATH") and restart DSH.')
   error.code = old ? 'old-python' : 'no-python'
   throw error
 }

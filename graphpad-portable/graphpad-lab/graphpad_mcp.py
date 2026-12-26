@@ -45,7 +45,7 @@ TOOLS: list[dict[str, Any]] = [
         "description": (
             "Operating manual of these tools. Read topic 'overview' before the first use, 'formatting' before format_graph, "
             "'dialogs' before edit_dialog, 'data' for data shapes, 'limits' for what Prism cannot do, 'reporting' for the form of the "
-            "answer to the user (methods, results and legend in English and Chinese), 'figure_quality' before a figure is finished."
+            "answer to the user (methods, results and legend in the selected report language), 'figure_quality' before a figure is finished."
         ),
         "inputSchema": {
             "type": "object",
@@ -321,7 +321,7 @@ TOOLS: list[dict[str, Any]] = [
         "description": (
             "Run a statistical test, curve fit or data transformation of Prism on a data table of a .pzfx project and save it "
             "there as a native analysis. Returns every page of Prism's results and 'report': methods, results and figure legend "
-            "in English and Chinese for a paper. Always show the report in your answer in both languages (form: "
+            "in the selected language (English by default). Always show the returned report (form: "
             "prism_manual(topic='reporting')). Use describe=true first to read the options of the Parameters dialog without "
             "changing the project; without options Prism's defaults are used."
         ),
@@ -432,7 +432,7 @@ TOOLS: list[dict[str, Any]] = [
                     "type": ["object", "null"],
                     "description": "File type to full path of an .exe, e.g. {\"pdf\": \"C:/.../Acrobat.exe\"}; null for a type = the program Windows uses.",
                 },
-                "report_language": {"type": ["string", "null"], "description": "both, en or zh."},
+                "report_language": {"type": ["string", "null"], "description": "en (default), zh or both."},
                 "prism_exe": {"type": ["string", "null"], "description": "The Prism to use: full path of its program or folder; null = automatic. prism_settings() lists the installed ones."},
                 "keep_days": {"type": ["integer", "null"], "description": "Move output folders the tools made to the Recycle Bin when untouched for 7, 30 or 90 days; 0 = never (default)."},
                 "keep_prism_open": {"type": ["integer", "null"], "description": "Minutes the hidden Prism stays open after a call, so the next call starts faster: 0, 2, 5 (default) or 10."},
@@ -848,10 +848,10 @@ def _settings(args: dict[str, Any]) -> dict[str, Any]:
 #: Commands that clients show in their own menu (Claude Code and OpenCode: after "/").
 PROMPTS = {
     "settings": (
-        "PrismMCP settings / 设置",
-        "Show and change the defaults: export formats, resolution, output folder, what to open, programs, report language. 查看和修改默认设置",
+        "PrismMCP settings",
+        "Show and change the defaults: export formats, resolution, output folder, what to open, programs, report language.",
         "Call the graphpad tool prism_settings without arguments. Show me every setting with its present value and the possible values "
-        "in a short table, in the language I use in this chat (Chinese if you do not know), and ask what I want to change. Then make "
+        "in a short table in English, and ask what I want to change. Then make "
         "the changes with prism_settings and show the result.",
     ),
 }
@@ -1195,7 +1195,7 @@ def _handle(message: dict[str, Any]) -> None:
                     "computer, hidden. Call prism_manual(topic='overview') first. Usual order: list_graph_types, create_graph, "
                     "look at the preview, format_graph for colors, fonts, axes and annotations, edit_dialog for any other "
                     "Prism option, add_analysis for statistics, create_layout for multi-panel figures. When copying an existing figure, check each round with compare_figure. Before a figure is finished, call check_figure and mend what it finds. "
-                    "After add_analysis, show its report (methods, results, legend) in the answer in English and Chinese, in the form of "
+                    "After add_analysis, show its report (methods, results, legend) in the configured language(s), following "
                     "prism_manual(topic='reporting'). Show the user each finished picture: when a result has a show_user line, copy it (a Markdown image "
                     "with the full path) into your reply unchanged; many clients display it even when you cannot see images. Calls take 3-30 s." + ps.note()
                 ),

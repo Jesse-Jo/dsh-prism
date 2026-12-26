@@ -2,8 +2,7 @@
 
 Use this skill for GraphPad/Prism graphs, publication figures, statistics computed by Prism, or editable `.pzfx` projects.
 
-The server drives the GraphPad Prism 10 installed on this machine, hidden. Prism draws, calculates and exports; nothing leaves the
-machine. If the `graphpad` tools are missing, say that the MCP server is not connected; do not draw the figure with another library
+The server drives the GraphPad Prism 10 installed on this machine, hidden. Prism draws, calculates, and exports locally. The MCP client may forward tool results and previews to a model provider. If the `graphpad` tools are missing, say that the MCP server is not connected; do not draw the figure with another library
 and call it GraphPad.
 
 ## Start
@@ -25,7 +24,7 @@ Call `prism_manual` (no arguments) once: it explains the tools and lists the top
 ## The answer
 
 After every analysis, show in the chat which test was run and why, and then methods, results and figure legend in the style of a paper,
-in English **and** Chinese: the `report` of `add_analysis`, in the form of `prism_manual` topic `reporting`. Fill the open [brackets] from
+using the report fields returned by `add_analysis` (English by default, Chinese or both if configured). Follow `prism_manual` topic `reporting`. Fill the open [brackets] from
 what the user said, or ask. Never change a number.
 
 ## Rules

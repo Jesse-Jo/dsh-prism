@@ -1,7 +1,14 @@
 # The answer to the user
 
-After a task, show the answer in this form in the chat. It is part of the work: a file path alone is not an answer. Text about the
-statistics is given in **English and Chinese** (only one of them if the user set `report_language`), in the style of a paper. The rest is in the user's language.
+Use the format below when presenting results. Include the output paths and explain what the analysis found.
+
+Reports default to **English**. Follow the fields returned by `add_analysis` for the current `report_language` setting.
+
+- `en` uses the English fields shown below.
+- `zh` uses `methods_zh`, `results_zh`, and `legend_zh` with Chinese headings.
+- `both` presents the English and Chinese versions of each section together.
+
+Write the rest of the reply in the user's language.
 
 ## Form
 
@@ -15,18 +22,12 @@ Test: <name of the test> (<why it fits: design, number of groups, paired or not>
 
 **Methods (English)**
 <report.methods_en>
-**方法（中文）**
-<report.methods_zh>
 
 **Results (English)**
 <report.results_en>
-**结果（中文）**
-<report.results_zh>
 
 **Figure legend (English)**
 <title sentence>. <report.legend_en>
-**图注（中文）**
-<标题句>。<report.legend_zh>
 
 ### Please check
 <each entry of report.check_first that applies, each open [bracket], each warning, each 'consider' you left>
@@ -79,21 +80,15 @@ one with the smallest P value. If the user's test does not fit the design, say s
 - "did not differ significantly", not "were equal"; `P = 0.06` is not "a trend towards significance".
 - "correlated with", not "caused".
 - Stars need a key in the legend: * P < 0.05, ** P < 0.01, *** P < 0.001, **** P < 0.0001. Better: exact P values in the graph.
-- 中文用"差异有统计学意义 / 差异无统计学意义"，不用"显著相等"或"有显著趋势"。
 
 ## Example (made-up data)
 
 > **Methods (English)** Differences among the groups were assessed with an ordinary one-way ANOVA, followed by Tukey's multiple
 > comparisons test. P < 0.05 was considered statistically significant. Analyses were performed in GraphPad Prism version 10.1.2
 > (GraphPad Software, Boston, MA, USA).
-> **方法（中文）** 多组间差异采用普通单因素方差分析进行比较，并以 Tukey 多重比较检验进行两两比较。以 P < 0.05 为差异有统计学意义。统计分析使用
-> GraphPad Prism 10.1.2（GraphPad Software, Boston, MA, USA）完成。
 >
 > **Results (English)** The groups differed significantly overall (F(2, 12) = 56.29, R² = 0.9037, P < 0.0001; n = 5 per group).
 > Pairwise comparisons: Control vs. Low, mean difference −2.120, 95% CI −3.580 to −0.6604, adjusted P = 0.0058; …
-> **结果（中文）** 各组间总体差异有统计学意义（F(2, 12) = 56.29，R² = 0.9037，P < 0.0001；每组 n = 5）。两两比较：Control vs. Low，均值差
-> −2.120，95% CI −3.580 至 −0.6604，校正后 P = 0.0058；……
 >
 > **Figure legend (English)** Expression rises with dose. Data are mean ± SD; n = 5 mice per group; ordinary one-way ANOVA with Tukey's
 > multiple comparisons test. ** P < 0.01; **** P < 0.0001.
-> **图注（中文）** 表达量随剂量升高。数据以均值 ± SD 表示；每组 n = 5 只小鼠；普通单因素方差分析及 Tukey 多重比较检验。** P < 0.01；**** P < 0.0001。

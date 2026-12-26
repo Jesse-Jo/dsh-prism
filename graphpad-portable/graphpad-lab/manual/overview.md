@@ -33,7 +33,7 @@ user can open and edit. Nothing is drawn or calculated by another program.
 6. Copying an existing figure: `compare_figure` after each round (topic `compare`).
 7. `check_figure`: mend what it finds, then answer its questions from the picture (topic `figure_quality`).
 8. `create_layout` with the finished projects.
-9. Answer in the form of topic `reporting`: files, and for every analysis the methods, results and legend in English **and** Chinese
+9. Answer in the form of topic `reporting`: files, and for every analysis the methods, results and legend in the selected report language(s)
    (`report` in the result of `add_analysis`).
 
 Each tool returns the path of the project to use next. `format_graph` and `edit_dialog` write a copy, unless
@@ -44,7 +44,7 @@ Each tool returns the path of the project to use next. `format_graph` and `edit_
 - Unknown options, names and values are refused with the list of valid ones. Read the message and correct the call.
 - `warnings` in a result name settings Prism did not keep. Tell the user, or try the dialog.
 - Look at the preview before saying a figure is finished, and run `check_figure`.
-- Never run an analysis silently: say which test was run and why, and show its report in both languages.
+- Never run an analysis silently: say which test was run and why, and show its report in the language(s) returned by `add_analysis`.
 - One call runs at a time; calls wait for each other. Allow 120 s per call.
 - Prism runs only once, so every tool that needs it waits while the user's own Prism is open (60 s, `GP_WAIT_FOR_PRISM`),
   then stops with `PrismInUse`. Ask the user to save and close Prism, then repeat the call. Never close it yourself.

@@ -59,30 +59,6 @@ window.__ModuleLoader__.load({
     const TESTED = '10.1.2'
     const GROUPS = [['project', ['prism']], ['picture', ['png', 'tif', 'jpg', 'bmp']], ['vector', ['pdf', 'eps', 'emf', 'wmf']]]
 
-    const zh = {
-      scope: '这些是默认值。对某一张图的单独要求优先。',
-      prism: 'GraphPad Prism', prismHint: '用哪一个已安装的 Prism 作图和打开工程。',
-      auto: '自动', autoNow: '当前会用：{0}', autoNone: '没有找到已安装的 Prism，请选择它的安装文件夹。',
-      en: '英文版', zh: '中文版', tested: '已测试', untested: '未在此版本上测试', cnNote: '暂不支持', cnWhy: '工具按英文界面识别 Prism 的对话框，中文版无法使用。请选同一文件夹里的英文版，工程文件完全相同。',
-      other: '其他位置…', otherHint: '选择 Prism 的安装文件夹，例如 C:\\Program Files\\GraphPad\\Prism10。',
-      noExe: '这个文件夹里没有找到 Prism 程序，请重新选择。', custom: '自选位置',
-      exports: '导出', formats: '文件格式', formatsHint: '可编辑的 .pzfx 工程总会保存。.prism 只有 Prism 10 及以上能打开。',
-      project: '工程', picture: '图片', vector: '矢量图', always: '总会保存',
-      dpi: '分辨率', dpiHint: '用于 PNG、TIF、JPG、BMP。自动：新建图 600 dpi，其余 300 dpi。', dpiAuto: '自动',
-      folder: '保存位置', folderDefault: '默认：程序目录下的 renders 文件夹', folderHint: '每次操作会在这里新建一个子文件夹。',
-      keep: '自动清理', keepHint: '把工具自己建的、多少天没改过的子文件夹移到回收站，可以还原。每天最多一次。', keepOff: '不清理', days: '{0} 天',
-      warm: '保持 Prism 打开', warmHint: '两次调用之间不关闭隐藏的 Prism，每次快约 3 秒。屏幕上看不到它，也不影响你自己打开 Prism。', warmOff: '每次关闭', minutes: '{0} 分钟',
-      preview: '对话里显示预览图', previewHint: '每张做好的图直接显示在 Agent 的回答里。', on: '显示', off: '不显示',
-      browse: '浏览…', reset: '恢复默认',
-      after: '回答与完成后', open: '完成后自动打开', openHint: 'Prism 在屏幕上打开期间，Agent 不能继续改图，看完请关闭。',
-      nothing: '不打开', projectFile: 'Prism 工程', pictures: '图片', outFolder: '文件夹',
-      language: '统计说明的语言', languageHint: '分析后 Agent 写的方法、结果和图注。', both: '中英文', english: '英文', chinese: '中文',
-      noPicker: '这个 DSH 不能打开文件夹选择窗口，请在下面粘贴完整路径。', paste: '粘贴完整路径后按回车', pickFailed: '没能打开文件夹选择窗口：{0}',
-      badPath: '请填完整路径，例如 D:\\figures。',
-      save: '保存', saving: '保存中…', saveFailed: '设置没有被接受，请检查后再保存。',
-      readOnly: '此处的设置为只读。', unavailable: '暂时无法读取设置。',
-      lang: 'zh', ready: '已就绪', readyText: 'Python {0}', notReady: '还不能使用',
-    }
     const en = {
       scope: 'These are defaults. What you ask for one figure comes first.',
       prism: 'GraphPad Prism', prismHint: 'Which installed Prism draws the graphs and opens projects.',
@@ -100,12 +76,12 @@ window.__ModuleLoader__.load({
       browse: 'Browse…', reset: 'Reset',
       after: 'Replies and results', open: 'Open when finished', openHint: 'While Prism is open on your screen, the agent cannot edit graphs. Close it when done.',
       nothing: 'Nothing', projectFile: 'Prism project', pictures: 'Pictures', outFolder: 'Folder',
-      language: 'Language of analysis reports', languageHint: 'Methods, results and legend written after an analysis.', both: 'Both', english: 'English', chinese: 'Chinese',
+      language: 'Language of analysis reports', languageHint: 'Choose English (default), Chinese, or both for the methods, results, and figure legend.', both: 'Both', english: 'English', chinese: 'Chinese',
       noPicker: 'This DSH cannot open a folder chooser. Paste the full path below.', paste: 'Paste the full path, then press Enter', pickFailed: 'The folder chooser did not open: {0}',
       badPath: 'Enter a full path, such as D:\\figures.',
       save: 'Save', saving: 'Saving…', saveFailed: 'The settings were not accepted. Check them and save again.',
       readOnly: 'Settings are read-only here.', unavailable: 'The settings are not available at the moment.',
-      lang: 'en', ready: 'Ready', readyText: 'Python {0}', notReady: 'Not ready yet',
+      ready: 'Ready', readyText: 'Python {0}', notReady: 'Not ready yet',
     }
     const FULL = /^([A-Za-z]:[\\/]|\\\\[^\\/]+[\\/][^\\/]+)/
     const fill = (text, value) => text.replace('{0}', value)
@@ -187,7 +163,7 @@ window.__ModuleLoader__.load({
       },
       h('div', { className: 'gp-form' },
         bridge.problem
-          ? h('div', { className: 'gp-status gp-status-bad', role: 'alert' }, h('strong', null, t('notReady')), h('span', null, bridge.message.split(' / ')[t('lang') === 'zh' ? 1 : 0] ?? bridge.message))
+          ? h('div', { className: 'gp-status gp-status-bad', role: 'alert' }, h('strong', null, t('notReady')), h('span', null, bridge.message))
           : bridge.python ? h('div', { className: 'gp-status', title: `${bridge.python}\n${bridge.server}` }, h('span', { className: 'gp-dot', 'aria-hidden': true }), h('strong', null, t('ready')), h('span', { className: 'gp-hint' }, fill(t('readyText'), `${bridge.python_version} · ${bridge.python}`))) : null,
         h('p', { className: 'gp-hint' }, t('scope')),
         notice ? h('p', { className: 'gp-notice', role: 'status' }, notice) : null,
@@ -243,7 +219,7 @@ window.__ModuleLoader__.load({
     return {
       inject: ['slots', 'locale', 'configForms'],
       apply(ctx) {
-        ctx.effect(() => ctx.locale.register('graphpadPrism', { en, zh }))
+        ctx.effect(() => ctx.locale.register('graphpadPrism', { en, zh: en }))
         const shared = ctx.configForms.get(ENTRY)
         const form = { subscribe: (f) => shared.subscribe(f), getSnapshot: () => shared.getSnapshot(), mutate: (ops) => shared.mutate(ops) }
         ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register(

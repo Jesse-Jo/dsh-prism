@@ -28,7 +28,7 @@ OPENABLE = ("pzfx", *FORMATS, "csv")
 CHOICES = {"open_when_done": ("nothing", "project", "pictures", "folder"), "report_language": ("both", "en", "zh"), "png_dpi": (100, 300, 600, 1200),
            "keep_days": (0, 7, 30, 90), "keep_prism_open": (0, 2, 5, 10), "preview_in_chat": (True, False)}
 DEFAULTS: dict[str, Any] = {
-    "formats": ["png", "pdf"], "png_dpi": None, "output_folder": None, "open_when_done": "nothing", "programs": {}, "report_language": "both",
+    "formats": ["png", "pdf"], "png_dpi": None, "output_folder": None, "open_when_done": "nothing", "programs": {}, "report_language": "en",
     "prism_exe": None, "keep_days": 0, "keep_prism_open": 5, "preview_in_chat": True,
 }
 #: Reference Prism build. Other versions may use different menu and control IDs.
@@ -253,8 +253,8 @@ def note() -> str:
     if now["open_when_done"] != "nothing":
         what = {"project": "the final .pzfx (or .prism) project", "pictures": "the final exported pictures", "folder": "the output folder"}[now["open_when_done"]]
         out += f" The user wants {what} opened: when everything is finished, and only then, call open_result once for each."
-    if now["report_language"] != "both":
-        out += f" The user wants reports only in {'English' if now['report_language'] == 'en' else 'Chinese'}."
+    languages = {"en": "English only", "zh": "Chinese only", "both": "English and Chinese"}
+    out += f" Analysis report language: {languages[now['report_language']]}."
     return out
 
 

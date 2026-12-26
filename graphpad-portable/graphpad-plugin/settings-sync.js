@@ -10,7 +10,7 @@ export const ENTRY = 'graphpad-prism-skill' // the row id in cordis.patch.yml
 export const FILE = process.env.GP_SETTINGS || join(process.env.APPDATA || homedir(), 'PrismMCP', 'settings.json')
 
 const FORMATS = ['png', 'pdf', 'emf', 'eps', 'tif', 'jpg', 'bmp', 'wmf', 'prism']
-const DEFAULTS = { formats: ['png', 'pdf'], png_dpi: 0, output_folder: '', open_when_done: 'nothing', programs: {}, report_language: 'both', prism_exe: '', keep_days: 0, keep_prism_open: 5, preview_in_chat: true }
+const DEFAULTS = { formats: ['png', 'pdf'], png_dpi: 0, output_folder: '', open_when_done: 'nothing', programs: {}, report_language: 'en', prism_exe: '', keep_days: 0, keep_prism_open: 5, preview_in_chat: true }
 const FOLDER = /^$|^[A-Za-z]:[\\/]|^\\\\[^\\/]+[\\/][^\\/]+/
 const PROGRAM = /^([A-Za-z]:[\\/]|\\\\[^\\/]+[\\/]).*\.exe$/i
 
@@ -22,7 +22,7 @@ export function schema(z) {
     output_folder: z.string().pattern(FOLDER).default('').volatile(),
     open_when_done: z.union(['nothing', 'project', 'pictures', 'folder']).default('nothing').volatile(),
     programs: z.dict(z.string().pattern(PROGRAM)).default({}).volatile(),
-    report_language: z.union(['both', 'en', 'zh']).default('both').volatile(),
+    report_language: z.union(['both', 'en', 'zh']).default(DEFAULTS.report_language).volatile(),
     prism_exe: z.string().pattern(FOLDER).default('').volatile(),
     keep_days: z.union([0, 7, 30, 90]).default(0).volatile(),
     keep_prism_open: z.union([0, 2, 5, 10]).default(5).volatile(),

@@ -1,43 +1,68 @@
 # PrismMCP
 
-让支持 MCP 的 AI Agent 使用本机的 GraphPad Prism 作图、改图、统计和拼版。
+Use GraphPad Prism from DeepSeek Harness (DSH) or another Model Context Protocol (MCP) client. Create and edit graphs, run statistical analyses, assemble multi-panel layouts, and export figures. Prism runs locally in a hidden session and saves editable `.pzfx` projects.
 
-**需要：** Windows、已激活的 Prism 10.1.2、Python 3.10 以上。
+PrismMCP is an independent third-party project. It has no affiliation with or endorsement from GraphPad Software or DeepSeek. You need your own GraphPad Prism license.
 
-## 安装
+## Requirements
 
-```
-cd graphpad-portable
-python graphpad-lab\setup_clients.py
-```
+- Windows with an activated English installation of GraphPad Prism. The bridge was tested with Prism 10.1.2. Other versions may use different menus and dialogs.
+- Python 3.10 or later. The server uses only the Python standard library.
+- DeepSeek Harness or another MCP client that supports stdio.
 
-显示 `Self-test: OK` 后，把打印出的对应配置贴进你的 Agent，再重启它。
+Keep `graphpad-lab` and `graphpad-plugin` together inside `graphpad-portable`. If you downloaded a ZIP, extract it to a permanent location first.
 
-**DSH：** 在 DSH 中安装本地插件 `graphpad-plugin`（`dsh plugin add "<路径>\graphpad-portable\graphpad-plugin"`），不用填路径。插件页顶部显示“已就绪”即可；没找到 Python 时那里会说明。
+## Install in DeepSeek Harness
 
-找不到 Prism 时，在下面的设置里选 Prism 的安装文件夹，或把环境变量 `GP_PRISM_EXE` 设为 `prism10_EN.exe` 的完整路径。只能用英文版 Prism。
+From the repository root, run the following in PowerShell.
 
-## 使用
-
-先关闭 Prism（开着时工具会等你关掉，最多 60 秒），再直接向 Agent 说明要画的图。结果是可继续编辑的 `.pzfx` 和导出的图片。
-
-## 设置
-
-默认导出格式（可加 `.prism`）、分辨率、输出文件夹、完成后打开什么、统计说明的语言、用哪一个已装的 Prism，可以这样改：
-
-- DSH：插件页 → GraphPad Prism 本地桥接，文件夹点“浏览…”选择；
-- 其它 Agent：直接说，例如“以后都导出 PDF，存到 D:\figures”。
-
-设置保存在 `%APPDATA%\PrismMCP\settings.json`，更新不会丢。
-
-## 更新
-
-```
-git pull
-cd graphpad-portable
-python graphpad-lab\setup_clients.py
+```powershell
+dsh plugin add "$PWD\graphpad-portable\graphpad-plugin"
 ```
 
-然后完全退出并重启 Agent。0.7.0 起 DSH 不再需要 `--write-dsh`。
+You can also select the local `graphpad-plugin` folder on the DSH Plugins page. Open **GraphPad Prism local bridge** and check for **Ready**. This confirms that the plugin found Python and the server script. Ask the agent to run `prism_status` to check Prism itself.
 
-`git pull` 提示 `cordis.patch.yml` 会被覆盖时（0.7.0 以前的版本在里面写了路径），先运行 `git checkout -- graphpad-portable/graphpad-plugin/cordis.patch.yml`，再重复上面三步。用 ZIP 下载的，重新下载并解压覆盖到原位置。
+## Set up another MCP client
+
+From the repository root, run the self-test in PowerShell.
+
+```powershell
+python .\graphpad-portable\graphpad-lab\setup_clients.py
+```
+
+Look for `Self-test: OK`. Copy the printed configuration for your client and restart it. The script prints configuration examples without changing your client settings.
+
+If the bridge cannot find Prism, choose its installation folder in DSH or set `GP_PRISM_EXE` to the full path of `prism10_EN.exe`. The Chinese executable uses different dialog titles and is unsupported.
+
+## Try a graph
+
+Save your work and close any open Prism windows. The bridge waits up to 60 seconds for you to close Prism. Try this request with synthetic data.
+
+> Create a column scatter plot in Prism. Show the individual values and the mean with SD for Control (3, 4, 5, 4) and Treatment (6, 8, 7, 7). Save the editable project and export a PDF.
+
+Keep a backup of existing projects. `add_analysis` saves changes in the supplied project. Editing tools can also replace a project when you enable `overwrite`.
+
+## Settings
+
+Open **Plugins → GraphPad Prism local bridge** in DSH, or ask your agent to change a default with `prism_settings`. For example, ask it to save future PDFs to `D:\figures`. You can also choose export formats (including `.prism`), resolution, which result to open, and which Prism installation to use.
+
+Analysis reports default to **English**. Choose **Chinese** or **Both** under **Language of analysis reports** to change the report language without changing the interface. Existing `en`, `zh`, and `both` settings are supported. If an older settings file omitted the language, choose **Both** to restore bilingual reports.
+
+Settings are stored in `%APPDATA%\PrismMCP\settings.json` and survive updates. See the [settings reference](graphpad-portable/graphpad-lab/manual/settings.md) and [tool overview](graphpad-portable/graphpad-lab/manual/overview.md).
+
+## Data and privacy
+
+Prism performs the calculations and rendering locally. Your MCP client may send prompts, results, file paths, and images to a model provider. Hiding previews in chat only controls their display in replies. Check your client's data policy before using sensitive data.
+
+## Update
+
+For a Git checkout, run these commands from the repository root, then fully quit and restart the client.
+
+```powershell
+git pull --ff-only
+python .\graphpad-portable\graphpad-lab\setup_clients.py
+```
+
+If a pre-0.7.0 installation has local changes to `graphpad-portable/graphpad-plugin/cordis.patch.yml`, back them up before restoring that file and pulling again. DSH has discovered paths automatically since 0.7.0, so `--write-dsh` is no longer needed.
+
+For a ZIP installation, back up your projects and replace the distribution files in the original location. Restart the client.

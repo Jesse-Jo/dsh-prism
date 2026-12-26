@@ -10,7 +10,7 @@ instead; an argument always comes before a setting. So **leave these arguments o
 | `png_dpi` | 100, 300, 600, 1200 | 600 for `create_graph` and `render_graph`, else 300 |
 | `output_folder` | full path; each call makes a new folder in it | `renders` in the program folder |
 | `open_when_done` | `nothing`, `project`, `pictures`, `folder` | `nothing` |
-| `report_language` | `both`, `en`, `zh` | `both` |
+| `report_language` | `en` (English), `zh` (Chinese), `both` (bilingual) | `en` |
 | `prism_exe` | full path of the Prism program (`prism10_EN.exe`) or of its folder | found automatically |
 | `keep_days` | 0, 7, 30, 90: move output folders the tools made to the Recycle Bin when untouched this long | 0 (never) |
 | `keep_prism_open` | 0, 2, 5, 10: minutes the hidden Prism stays open after a call | 5 |

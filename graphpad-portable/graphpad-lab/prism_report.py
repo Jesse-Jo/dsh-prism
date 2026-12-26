@@ -648,7 +648,7 @@ def build(
             "complete": False,
             "methods_en": f"[One sentence: what “{label}” was used for, and the options chosen.] {prism_en}",
             "methods_zh": f"[用一句话说明“{label}”的用途和所选选项。]{prism_zh}",
-            "to_do": "There is no ready text for this analysis. Write results in English and Chinese from 'pages', in the form of prism_manual topic 'reporting'. Copy numbers; never calculate any.",
+            "to_do": "There is no ready text for this analysis. Write results from 'pages' in the language(s) of the returned methods, in the form of prism_manual topic 'reporting'. Copy numbers; never calculate any.",
         }
     methods = list(w.methods)
     if "{correction}" in methods[0]:
@@ -696,5 +696,5 @@ def build(
         "legend_en": f"{what[0]}{n_en}; {test_en}" + (f". {'; '.join(key_en)}" if key_en else "") + ".",
         "legend_zh": _spaced(f"{what[1]}{n_zh}；{test_zh}" + (f"。{'；'.join(key_zh)}" if key_zh else "") + "。"),
         "check_first": w.cautions,
-        "to_do": "Show methods, results and legend in English and Chinese, in the form of prism_manual topic 'reporting'. Fill every [bracket] from what the user said, or ask; never guess.",
+        "to_do": "Show methods, results and legend in the language(s) returned, in the form of prism_manual topic 'reporting'. Fill every [bracket] from what the user said, or ask; never guess.",
     }

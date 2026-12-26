@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "GraphPad Prism 本地桥接",
-    "description": "使用本机的 Prism 作图、改图、统计和拼版，结果为可编辑的 .pzfx。",
+    "title": "GraphPad Prism local bridge",
+    "description": "Create, edit, analyze and lay out native GraphPad Prism graphs with the Prism on this computer.",
     "detail": "docs/DETAIL.md"
   }
 }
