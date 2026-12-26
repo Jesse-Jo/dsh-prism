@@ -1,0 +1,19 @@
+# No paths to fill in: DSH's own Node runs launch.mjs, which finds Python and ../graphpad-lab by itself.
+- insert:
+    - id: graphpad-prism-skill
+      name: '@local/graphpad-prism'
+      config: {}
+    - id: graphpad-prism-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: graphpad
+        transport: stdio
+        command: !!js process.execPath
+        args:
+          - !!js "process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('@local/graphpad-prism/launch')"
+        cwd: !!js "process.getBuiltinModule('node:os').homedir()"
+        env:
+          ELECTRON_RUN_AS_NODE: '1'
+        failOnStartupError: true
+        toolCallTimeoutMs: 300000
+        startupTimeoutMs: 60000

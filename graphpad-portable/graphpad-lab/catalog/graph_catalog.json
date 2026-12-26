@@ -1,0 +1,6682 @@
+{
+ "layouts": {
+  "oneway": {
+   "table_type": "OneWay",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points only"
+      },
+      {
+       "graph_type": "Points & connecting line"
+      },
+      {
+       "graph_type": "Connecting line only"
+      },
+      {
+       "graph_type": "Spikes"
+      },
+      {
+       "graph_type": "Area fill"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "xy_single": {
+   "table_type": "XY",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points only"
+      },
+      {
+       "graph_type": "Points & connecting line"
+      },
+      {
+       "graph_type": "Connecting line only"
+      },
+      {
+       "graph_type": "Spikes"
+      },
+      {
+       "graph_type": "Area fill"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "xy_replicates": {
+   "table_type": "XY",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Points & connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Box & whiskers"
+      },
+      {
+       "graph_type": "Low-High"
+      },
+      {
+       "graph_type": "Individual replicates",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Repeated measures with each replicate connected",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Individual replicates with means or medians connected",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Spikes with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Area fill with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Repeated measures. Matched values spread across a row.",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Repeated measures. Matched values stacked in subcolumns.",
+       "tab": "Individual values",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Interleaved low-high",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Separated low-high",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Interleaved box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Separated box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Interleaved violin",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Separated violin",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "xy_summary": {
+   "table_type": "XY",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Points & connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Spikes with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Area fill with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "twoway_single": {
+   "table_type": "TwoWay",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points only"
+      },
+      {
+       "graph_type": "Points & connecting line"
+      },
+      {
+       "graph_type": "Connecting line only"
+      },
+      {
+       "graph_type": "Spikes"
+      },
+      {
+       "graph_type": "Area fill"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Lines",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Side by side scatter",
+       "tab": "Three-way"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "twoway_replicates": {
+   "table_type": "TwoWay",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Points & connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Box & whiskers"
+      },
+      {
+       "graph_type": "Low-High"
+      },
+      {
+       "graph_type": "Individual replicates",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Repeated measures with each replicate connected",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Individual replicates with means or medians connected",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Spikes with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Area fill with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Repeated measures. Matched values spread across a row.",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Repeated measures. Matched values stacked in subcolumns.",
+       "tab": "Individual values",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Lines",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Side by side scatter",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Interleaved low-high",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Separated low-high",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Interleaved box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Separated box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Interleaved violin",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Separated violin",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "twoway_summary": {
+   "table_type": "TwoWay",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Points & connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Spikes with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Area fill with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "SD"
+      },
+      {
+       "graph_type": "Lines",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Three-way"
+      },
+      {
+       "graph_type": "Side by side scatter",
+       "tab": "Three-way"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "contingency": {
+   "table_type": "Contingency",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points only"
+      },
+      {
+       "graph_type": "Points & connecting line"
+      },
+      {
+       "graph_type": "Connecting line only"
+      },
+      {
+       "graph_type": "Spikes"
+      },
+      {
+       "graph_type": "Area fill"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "survival": {
+   "table_type": "Survival",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points only"
+      },
+      {
+       "graph_type": "Points & connecting line"
+      },
+      {
+       "graph_type": "Connecting line only"
+      },
+      {
+       "graph_type": "Spikes"
+      },
+      {
+       "graph_type": "Area fill"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "parts_of_whole": {
+   "table_type": "PartsOfWhole",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points only"
+      },
+      {
+       "graph_type": "Points & connecting line"
+      },
+      {
+       "graph_type": "Connecting line only"
+      },
+      {
+       "graph_type": "Spikes"
+      },
+      {
+       "graph_type": "Area fill"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "nested": {
+   "table_type": "Nested",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Points & connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Individual replicates",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Repeated measures with each replicate connected",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Individual replicates with means or medians connected",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned",
+       "plot_kinds": [
+        "Each Replicate"
+       ],
+       "default_plot_kind": "Each Replicate"
+      },
+      {
+       "graph_type": "Connecting line with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Spikes with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      },
+      {
+       "graph_type": "Area fill with error bars",
+       "plot_options": [
+        "SD",
+        "SEM",
+        "95% CI",
+        "Range"
+       ],
+       "default_plot": "SD",
+       "plot_kinds": [
+        "Mean only",
+        "Mean and Error",
+        "Geometric mean",
+        "Geometric mean with error",
+        "Median only",
+        "Median and Error"
+       ],
+       "default_plot_kind": "Mean and Error"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Repeated measures. Matched values spread across a row.",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Repeated measures. Matched values stacked in subcolumns.",
+       "tab": "Individual values",
+       "plot_options": [
+        "Aligned",
+        "Staggered"
+       ],
+       "default_plot": "Aligned"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map",
+       "plot_options": [
+        "Mean",
+        "Median",
+        "Geometric mean",
+        "SD",
+        "SEM",
+        "%CV"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Interleaved low-high",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Separated low-high",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Interleaved box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Separated box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Interleaved violin",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Separated violin",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  },
+  "multiple_variables": {
+   "table_type": "MultipleVariables",
+   "families": [
+    {
+     "family": "XY",
+     "graph_types": [
+      {
+       "graph_type": "Points only"
+      },
+      {
+       "graph_type": "Points & connecting line"
+      },
+      {
+       "graph_type": "Connecting line only"
+      },
+      {
+       "graph_type": "Spikes"
+      },
+      {
+       "graph_type": "Area fill"
+      }
+     ]
+    },
+    {
+     "family": "Column",
+     "graph_types": [
+      {
+       "graph_type": "Scatter plot",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter plot with bar",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Before-after",
+       "tab": "Individual values",
+       "plot_options": [
+        "Symbols & lines",
+        "Lines only",
+        "Arrows"
+       ],
+       "default_plot": "Symbols & lines"
+      },
+      {
+       "graph_type": "Floating bars (min to max)",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at median"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin plot",
+       "tab": "Box and violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      },
+      {
+       "graph_type": "Column bar graph",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Column mean, error bars & mean connected",
+       "tab": "Mean/median & error",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "Median with interquartile range"
+       ],
+       "default_plot": "Mean with SD"
+      }
+     ]
+    },
+    {
+     "family": "Grouped",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved scatter with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Separated scatter graph with bars",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Superimposed scatter",
+       "tab": "Individual values",
+       "plot_options": [
+        "Mean",
+        "No line or error bar",
+        "Grand mean",
+        "Grand median"
+       ],
+       "default_plot": "Mean"
+      },
+      {
+       "graph_type": "Interleaved bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated bar graph",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Stacked bars",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Interleaved symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Separated symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median)",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Superimposed symbols (at mean or median) with connecting line",
+       "tab": "Summary data"
+      },
+      {
+       "graph_type": "Viridis heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Magma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Inferno heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Plasma heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Gray scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Blue scale heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Double gradient heat map",
+       "tab": "Heat Map"
+      },
+      {
+       "graph_type": "Rainbow heat map",
+       "tab": "Heat Map"
+      }
+     ]
+    },
+    {
+     "family": "Contingency",
+     "graph_types": [
+      {
+       "graph_type": "Interleaved bars"
+      },
+      {
+       "graph_type": "Separated bar graph"
+      },
+      {
+       "graph_type": "Stacked bars"
+      }
+     ]
+    },
+    {
+     "family": "Survival",
+     "graph_types": [
+      {
+       "graph_type": "Staircase with ticks"
+      },
+      {
+       "graph_type": "Point to point, no error bars"
+      },
+      {
+       "graph_type": "Point to point, error bars"
+      },
+      {
+       "graph_type": "Staircase, points, no error bars"
+      }
+     ]
+    },
+    {
+     "family": "Parts of whole",
+     "graph_types": [
+      {
+       "graph_type": "Pie"
+      },
+      {
+       "graph_type": "Donut"
+      },
+      {
+       "graph_type": "Horizontal slices"
+      },
+      {
+       "graph_type": "Vertical slices"
+      },
+      {
+       "graph_type": "10 x 10 dot plot"
+      }
+     ]
+    },
+    {
+     "family": "Multiple variables",
+     "graph_types": [
+      {
+       "graph_type": "Bubble Plot"
+      }
+     ]
+    },
+    {
+     "family": "Nested",
+     "graph_types": [
+      {
+       "graph_type": "Scatter",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range",
+        "No line or error bar"
+       ],
+       "default_plot": "Median"
+      },
+      {
+       "graph_type": "Scatter with bar (bars plus points)",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Bar",
+       "plot_options": [
+        "Mean",
+        "Mean with SD",
+        "Mean with SEM",
+        "Mean with 95% CI",
+        "Mean with range",
+        "Geometric mean",
+        "Geometric mean with 95% CI",
+        "Geometric mean with geometric SD",
+        "Median",
+        "Median with 95% CI",
+        "Median with range"
+       ],
+       "default_plot": "Mean with SD"
+      },
+      {
+       "graph_type": "Low-High",
+       "plot_options": [
+        "Line at mean",
+        "Line at median",
+        "No line"
+       ],
+       "default_plot": "Line at mean"
+      },
+      {
+       "graph_type": "Box & whiskers",
+       "plot_options": [
+        "Min to Max",
+        "Tukey",
+        "10-90 percentile",
+        "5-95 percentile",
+        "2.5-97.5 percentile",
+        "1-99 percentile",
+        "Min to Max. Show all points"
+       ],
+       "default_plot": "Min to Max"
+      },
+      {
+       "graph_type": "Violin",
+       "plot_options": [
+        "Violin plot only",
+        "Violin plot. Show all points."
+       ],
+       "default_plot": "Violin plot only"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "prism_version": "10.1.2",
+ "generated_at": "2026-12-17T01:43:58",
+ "note": "From Prism's Create New Graph dialog."
+}

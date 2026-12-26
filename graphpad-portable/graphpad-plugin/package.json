@@ -1,0 +1,42 @@
+{
+  "name": "@local/graphpad-prism",
+  "version": "0.7.4",
+  "private": true,
+  "description": "Local GraphPad Prism bridge: an MCP server that drives the installed Prism (native graphs of any type, analyses, exports), plus the graphpad-prism skill.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./launch": "./launch.mjs"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "settings-sync.js",
+    "find-python.mjs",
+    "launch.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  }
+}
