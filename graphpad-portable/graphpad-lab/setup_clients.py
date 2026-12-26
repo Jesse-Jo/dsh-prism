@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SERVER = HERE / "graphpad_mcp.py"
 PYTHON = sys.executable
-DSH = HERE.parent / "graphpad-plugin" / "cordis.patch.yml"  # path-free since 0.7.0
+DSH_PACKAGE = HERE.parent.parent
 
 
 def self_test() -> str:
@@ -60,7 +60,7 @@ def main() -> int:
     print(f"OpenCode, older versions that reject \"servers\":\n{opencode_old}\n")
     print("Codex CLI (~/.codex/config.toml):")
     print(f"[mcp_servers.graphpad]\ncommand = '{PYTHON}'\nargs = ['{SERVER}']\ntool_timeout_sec = 300\n")
-    print(f'DeepSeek Harness (nothing to paste; the plugin finds Python and this folder itself):\n  dsh plugin add "{DSH.parent}"\n')
+    print(f'DeepSeek Harness (nothing to paste; the plugin finds Python and this folder itself):\n  dsh plugin --profile web add "{DSH_PACKAGE}"\n')
     print("Any other client: stdio transport, the command and argument above, tool timeout 300 s.")
     if "--write-dsh" in sys.argv[1:]:
         print("\n--write-dsh is no longer needed: the DSH plugin finds Python and this folder by itself. Nothing was written.")

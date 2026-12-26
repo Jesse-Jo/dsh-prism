@@ -1,0 +1,53 @@
+{
+  "name": "@local/graphpad-prism",
+  "version": "0.7.5",
+  "private": true,
+  "description": "Use a licensed local installation of GraphPad Prism on Windows to create graphs, run analyses and export figures in DeepSeek Harness.",
+  "type": "module",
+  "exports": {
+    ".": "./graphpad-portable/graphpad-plugin/index.js",
+    "./client": "./graphpad-portable/graphpad-plugin/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./graphpad-portable/graphpad-plugin/icon.svg",
+    "./launch": "./graphpad-portable/graphpad-plugin/launch.mjs"
+  },
+  "files": [
+    "locale/*.json",
+    "graphpad-portable/graphpad-plugin/index.js",
+    "graphpad-portable/graphpad-plugin/client.js",
+    "graphpad-portable/graphpad-plugin/settings-sync.js",
+    "graphpad-portable/graphpad-plugin/find-python.mjs",
+    "graphpad-portable/graphpad-plugin/launch.mjs",
+    "graphpad-portable/graphpad-plugin/cordis.patch.yml",
+    "graphpad-portable/graphpad-plugin/icon.svg",
+    "graphpad-portable/graphpad-plugin/assets/SKILL.md",
+    "graphpad-portable/graphpad-plugin/docs/DETAIL.md",
+    "graphpad-portable/graphpad-lab/*.py",
+    "graphpad-portable/graphpad-lab/catalog/graph_catalog.json",
+    "graphpad-portable/graphpad-lab/examples/figures/*.png",
+    "graphpad-portable/graphpad-lab/gallery/*.png",
+    "graphpad-portable/graphpad-lab/generated_templates/*.pzfx",
+    "graphpad-portable/graphpad-lab/manual/*.md",
+    "graphpad-portable/graphpad-lab/templates/*.pzfx"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./graphpad-portable/graphpad-plugin/cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jesse-Jo/dsh-prism.git"
+  }
+}

@@ -10,17 +10,25 @@ PrismMCP is an independent third-party project. It has no affiliation with or en
 - Python 3.10 or later. The server uses only the Python standard library.
 - DeepSeek Harness or another MCP client that supports stdio.
 
-Keep `graphpad-lab` and `graphpad-plugin` together inside `graphpad-portable`. If you downloaded a ZIP, extract it to a permanent location first.
-
 ## Install in DeepSeek Harness
 
-From the repository root, run the following in PowerShell.
+For the Web profile, run this command in PowerShell with Git installed.
 
 ```powershell
-dsh plugin add "$PWD\graphpad-portable\graphpad-plugin"
+dsh plugin --profile web add github:Jesse-Jo/dsh-prism
 ```
 
-You can also select the local `graphpad-plugin` folder on the DSH Plugins page. Open **GraphPad Prism local bridge** and check for **Ready**. This confirms that the plugin found Python and the server script. Ask the agent to run `prism_status` to check Prism itself.
+For a local installation, extract the full ZIP to a permanent location or clone the repository. From the repository root, run the following command instead. Keep the two folders under `graphpad-portable` together.
+
+```powershell
+dsh plugin --profile web add "$PWD"
+```
+
+Use only one installation method per profile. If you previously installed the `graphpad-plugin` subfolder, back up your outputs and remove the old plugin from that profile before switching.
+
+Restart DSH. On the Plugins page, open **GraphPad Prism local bridge** and check for **Ready**. This confirms that the plugin found Python and the server script. Ask the agent to run `prism_status` to check Prism itself.
+
+Under **Save to**, choose a permanent folder outside the plugin before creating projects. The default `renders` folder is inside the installation and can be lost during an update or removal.
 
 ## Set up another MCP client
 
@@ -56,7 +64,9 @@ Prism performs the calculations and rendering locally. Your MCP client may send 
 
 ## Update
 
-For a Git checkout, run these commands from the repository root, then fully quit and restart the client.
+For the GitHub installation, back up your outputs, repeat the GitHub install command, and restart DSH.
+
+For a local Git checkout, run these commands from the repository root, then fully quit and restart the client.
 
 ```powershell
 git pull --ff-only
