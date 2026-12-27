@@ -107,7 +107,7 @@ def _prism_program(value: Any) -> str:
 def find_prism() -> str:
     """The Prism to run: the one chosen in the settings, then GP_PRISM_EXE, then the usual places."""
     chosen = load()["prism_exe"]
-    if chosen and Path(chosen).is_dir():  # the plugin page picks folders
+    if chosen and Path(chosen).is_dir():  # a settings folder is also accepted
         chosen = str(_prism_in(Path(chosen)) or chosen)
     if chosen:
         if not Path(chosen).is_file():
@@ -124,7 +124,24 @@ def find_prism() -> str:
         return found[0]["path"]
     if installed():
         raise SettingsError(CHINESE)
-    raise SettingsError("GraphPad Prism was not found. Choose its program or folder in the settings (prism_settings, prism_exe).")
+    # Installations outside Program Files register their ProgID but no App Path.
+    if os.name == "nt":
+        import winreg
+        for prog in ("Prism10.Document", "Prism9.Document"):
+            try:
+                with winreg.OpenKey(winreg.HKEY_CLASSES_ROOT, prog + r"\CLSID") as key:
+                    clsid = winreg.QueryValue(key, "")
+                for sub in ("LocalServer", "LocalServer32"):
+                    try:
+                        with winreg.OpenKey(winreg.HKEY_CLASSES_ROOT, rf"CLSID\{clsid}\{sub}") as key:
+                            exe = winreg.QueryValue(key, "").strip('"').split('"')[0]
+                        if Path(exe).is_file() and not Path(exe).stem.lower().endswith("_cn"):
+                            return exe
+                    except OSError:
+                        continue
+            except OSError:
+                continue
+    raise SettingsError("GraphPad Prism was not found. Choose its program or folder in the settings (prism_settings, prism_exe), or set GP_PRISM_EXE.")
 
 
 def _checked(key: str, value: Any) -> Any:
@@ -268,7 +285,7 @@ def _launch(target: Path, program: "str | None") -> None:
                 os.startfile(target)  # noqa: S606  the program Windows has for this type
                 return
             quiet = {"stdin": subprocess.DEVNULL, "stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL, "close_fds": True}
-            try:  # so that it stays open when the MCP client ends
+            try:  # so that it stays open when the CLI process ends
                 subprocess.Popen([program, str(target)], creationflags=0x01000000, **quiet)
             except PermissionError:
                 subprocess.Popen([program, str(target)], **quiet)

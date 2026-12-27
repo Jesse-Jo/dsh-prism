@@ -6,12 +6,12 @@ Starting Prism and closing its start screen costs about 2.5 s, and every script 
 scripts run inside it through File > Run Script > Open Script File (0.3 s instead of about 2 s). After ``idle_seconds``
 without a call it is closed.
 
-Only the MCP server turns this on (setting ``keep_prism_open``); the command line keeps one Prism per step. Anything
+The CLI turns this on (setting ``keep_prism_open``) before each tool call. Anything
 unexpected (a message, a left-over document, a timeout) ends the kept Prism, and the step runs as before in a fresh
 one, so the result never depends on the kept Prism.
 
 Prism is single-instance only per desktop: a Prism the user starts on their own desktop is a separate program and
-never reaches this one (tested). Other server processes see the kept Prism in ``.locks/warm-<pid>.json`` and do not
+never reaches this one (tested). Other CLI processes see the kept Prism in ``.locks/warm-<pid>.json`` and do not
 take it for the user's.
 """
 

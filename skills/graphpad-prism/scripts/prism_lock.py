@@ -8,7 +8,7 @@ automations therefore end up sharing windows/dialogs.  Every Prism operation in
 the bridge (hidden UI automation *and* .pzc script runs) takes this lock so the
 operations are serialised even across processes.
 
-The lock is a plain O_EXCL file under graphpad-lab/.locks.  It is re-entrant
+The lock is a plain O_EXCL file under scripts/.locks.  It is re-entrant
 inside one process/thread, so nested helpers can acquire it safely.
 
 While it is held, the thread is on Prism's private desktop (prism_desktop).

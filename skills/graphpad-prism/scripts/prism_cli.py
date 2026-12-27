@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
-"""MCP server (stdio) for the GraphPad Prism installed on this computer.
+"""Command-line entry point of the GraphPad Prism agent skill.
 
-Uses only the Python standard library.  Tool calls run one after another in a
-worker thread, so the server keeps answering pings and reports progress while
-Prism works.  stdout carries only protocol messages; logs go to stderr.
+Uses only the Python standard library.  One invocation runs one tool: stdout
+carries JSON only, progress and tracebacks go to stderr.  The tool schemas
+and implementations live here; SKILL.md and references/ are the only other
+files an agent needs.
 """
 
 from __future__ import annotations
 
+import argparse
 import base64
 import json
-import os
-import queue
-import subprocess
 import sys
 import tempfile
 import threading
@@ -31,9 +30,7 @@ import prism_layout as pl  # noqa: E402
 import prism_project as pp  # noqa: E402
 import prism_settings as ps  # noqa: E402
 
-SERVER_NAME = "graphpad-prism-local"
-SERVER_VERSION = gb.VERSION
-MANUAL_DIR = Path(__file__).resolve().parent / "manual"
+MANUAL_DIR = Path(__file__).resolve().parent.parent / "references"
 MANUAL_TOPICS = (
     "overview", "data", "graphs", "formatting", "dialogs", "layouts", "analyses", "reporting", "figure_quality", "settings", "recipes",
     "compare", "limits", "troubleshooting",
@@ -62,7 +59,7 @@ TOOLS: list[dict[str, Any]] = [
         "name": "list_templates",
         "description": (
             "List the GraphPad Prism graph templates available on this machine "
-            "(Prism's built-in Portfolio plus graphpad-lab/templates). Returns "
+            "(Prism's built-in Portfolio plus the bundled templates). Returns "
             "each template id, Prism table type, data shape, short notes, and a "
             "preview image path. Filter with table_type (OneWay, XY, TwoWay, "
             "PartsOfWhole, Survival) or a query string."
@@ -80,13 +77,13 @@ TOOLS: list[dict[str, Any]] = [
                 },
                 "custom_only": {
                     "type": "boolean",
-                    "description": "Only list templates under graphpad-lab/templates.",
+                    "description": "Only list the bundled templates, not Prism's Portfolio.",
                 },
                 "include_generated": {
                     "type": "boolean",
                     "description": (
                         "Also list the native templates created on demand by create_graph "
-                        "(under graphpad-lab/generated_templates). Default false."
+                        "(under scripts/generated_templates). Default false."
                     ),
                 },
             },
@@ -200,7 +197,7 @@ TOOLS: list[dict[str, Any]] = [
                 },
                 "out_dir": {
                     "type": "string",
-                    "description": "Output directory. Default: a fresh folder under graphpad-lab/renders.",
+                    "description": "Output directory. Default: a fresh folder under scripts/renders.",
                 },
                 "basename": {
                     "type": "string",
@@ -650,9 +647,8 @@ def _menu_summary(exe: str) -> dict:
 def _show_user(path: str | Path | None) -> str | None:
     """A Markdown image of a finished picture, for the agent to put in its reply as it is.
 
-    The image block of a result reaches only the model, and some clients drop it when the model cannot read images
-    (DeepSeek Harness with a text-only model). Clients that render Markdown images from local paths (the DeepSeek Harness
-    web page does) show this line to the user whatever the model.
+    Agents that render Markdown from local paths show this line to the user even
+    when the model itself cannot read images.
     """
     if not path or not Path(path).is_file() or not ps.load()["preview_in_chat"]:
         return None
@@ -845,17 +841,6 @@ def _settings(args: dict[str, Any]) -> dict[str, Any]:
     return out
 
 
-#: Commands that clients show in their own menu (Claude Code and OpenCode: after "/").
-PROMPTS = {
-    "settings": (
-        "PrismMCP settings",
-        "Show and change the defaults: export formats, resolution, output folder, what to open, programs, report language.",
-        "Call the graphpad tool prism_settings without arguments. Show me every setting with its present value and the possible values "
-        "in a short table in English, and ask what I want to change. Then make "
-        "the changes with prism_settings and show the result.",
-    ),
-}
-
 #: Tools that write files in the formats the user chose.
 _EXPORTING = ("render_graph", "create_graph", "format_graph", "edit_dialog", "create_layout", "export_project")
 
@@ -963,7 +948,7 @@ def _call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
         except Exception as exc:
             return {"content": [{"type": "text", "text": str(exc)}], "isError": True}
         content: list[dict[str, Any]] = [
-            {"type": "text", "text": f"Preview for {info['template']}: {info['path']}\nshow_user: {_show_user(info['path'])}"}
+            {"type": "text", "text": json.dumps({**info, "show_user": _show_user(info["path"])}, ensure_ascii=False)}
         ]
         img = _image_block(info["path"])
         if img:
@@ -1105,198 +1090,155 @@ def _call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# MCP stdio protocol
+# CLI
 
 
-_OUT_LOCK = threading.Lock()
-_CALLS: "queue.Queue[tuple[Any, str, dict[str, Any], Any] | None]" = queue.Queue()
-_CANCELLED: set[Any] = set()
+class CLIError(ValueError):
+    """Bad command line or arguments; the tool itself was not run."""
 
 
-def _send(obj: dict[str, Any]) -> None:
-    line = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n"
-    with _OUT_LOCK:
-        sys.stdout.write(line)
-        sys.stdout.flush()
+def _validate(name: str, args: dict[str, Any]) -> None:
+    tool = next((t for t in TOOLS if t["name"] == name), None)
+    if tool is None:
+        raise CLIError(f"Unknown tool {name!r}. Run 'tools' to list them.")
+    schema = tool.get("inputSchema", {})
+    props = schema.get("properties", {})
+    missing = [k for k in schema.get("required", []) if args.get(k) in (None, "")]
+    unknown = [k for k in args if k not in props] if schema.get("additionalProperties") is False else []
+    if missing or unknown:
+        parts = []
+        if missing:
+            parts.append(f"missing argument(s) {missing}")
+        if unknown:
+            parts.append(f"unknown argument(s) {unknown}; valid: {sorted(props)}")
+        raise CLIError(f"{name}: " + "; ".join(parts) + ". Run 'schema <tool>' for the full schema.")
 
 
-def _work() -> None:
-    """Run queued tool calls one by one; Prism allows only one at a time."""
-    while True:
-        job = _CALLS.get()
-        if job is None:
-            return
-        rid, name, arguments, token = job
-        if rid in _CANCELLED:
-            _CANCELLED.discard(rid)
-            continue
-        done = threading.Event()
-        if token is not None:
-            threading.Thread(target=_report_progress, args=(token, name, done), daemon=True).start()
-        try:
-            import prism_cleanup
-
-            prism_cleanup.start()  # at most once a day, in the background
-            import prism_warm
-
-            prism_warm.configure(ps.load()["keep_prism_open"])
-            result = _call_tool(name, arguments)
-        except Exception as exc:
-            sys.stderr.write(traceback.format_exc())
-            sys.stderr.flush()
-            text = f"Missing argument: {exc}" if isinstance(exc, KeyError) else f"{type(exc).__name__}: {exc}"
-            result = {"content": [{"type": "text", "text": text}], "isError": True}
-        finally:
-            done.set()
-        if rid in _CANCELLED:
-            _CANCELLED.discard(rid)
-            continue
-        _response(rid, result)
+def _arguments(a: argparse.Namespace) -> dict[str, Any]:
+    """--args '<json>', --args @file, --args-file file, or a JSON object on stdin."""
+    text = ""
+    if a.args_file:
+        text = Path(a.args_file).read_text(encoding="utf-8-sig")
+    elif a.args:
+        text = Path(a.args[1:]).read_text(encoding="utf-8-sig") if a.args.startswith("@") else a.args
+    elif not sys.stdin.isatty():
+        text = sys.stdin.read().strip()
+    if not text:
+        return {}
+    try:
+        obj = json.loads(text)
+    except json.JSONDecodeError as exc:
+        raise CLIError(f"invalid JSON arguments: {exc}") from None
+    if not isinstance(obj, dict):
+        raise CLIError("arguments must be a JSON object")
+    return obj
 
 
-def _report_progress(token: Any, name: str, done: threading.Event) -> None:
+def _progress(name: str, done: threading.Event) -> None:
+    """One line on stderr every 5 s instead of protocol progress notifications."""
     start = time.time()
     while not done.wait(5.0):
-        seconds = int(time.time() - start)
-        _send({
-            "jsonrpc": "2.0", "method": "notifications/progress",
-            "params": {"progressToken": token, "progress": seconds, "message": f"{name}: Prism is working ({seconds} s)"},
-        })
+        sys.stderr.write(f"prism_cli: {name}: Prism is working ({int(time.time() - start)} s)\n")
+        sys.stderr.flush()
 
 
-def _response(rid: Any, result: Any) -> None:
-    _send({"jsonrpc": "2.0", "id": rid, "result": result})
+def _run(name: str, args: dict[str, Any]) -> dict[str, Any]:
+    import prism_cleanup
+    import prism_warm
+
+    prism_cleanup.start()  # at most once a day, in the background
+    prism_warm.configure(ps.load()["keep_prism_open"])
+    done = threading.Event()
+    threading.Thread(target=_progress, args=(name, done), daemon=True).start()
+    try:
+        raw = _call_tool(name, args)
+    finally:
+        done.set()
+    text = next((c["text"] for c in raw.get("content", []) if c.get("type") == "text"), "")
+    try:
+        result: Any = json.loads(text)
+    except (ValueError, TypeError):
+        result = text
+    out: dict[str, Any] = {"ok": not raw.get("isError", False), "tool": name, "result": result}
+    # An image content block cannot travel through stdout; the paths are already in the JSON result.
+    images = []
+    if isinstance(result, dict):
+        for key in ("preview", "example"):
+            p = result.get(key)
+            if p and Path(str(p)).is_file():
+                images.append(str(Path(str(p)).resolve()))
+        if result.get("show_user"):
+            out["show_user"] = result["show_user"]
+    if images:
+        out["images"] = images
+    if not out["ok"]:
+        out["error"] = result if isinstance(result, str) else "the tool reported an error"
+    return out
 
 
-def _error(rid: Any, code: int, message: str) -> None:
-    _send({"jsonrpc": "2.0", "id": rid, "error": {"code": code, "message": message}})
+def _emit(out: dict[str, Any]) -> None:
+    print(json.dumps(out, ensure_ascii=False, indent=2))
 
 
-def _handle(message: dict[str, Any]) -> None:
-    method = message.get("method")
-    rid = message.get("id")
-    if not isinstance(method, str):
-        return  # a response; this server sends no requests
-    params = message.get("params") or {}
-
-    if method == "initialize":
-        # Answer with the client's revision when it is one implemented here,
-        # otherwise with the newest implemented one, as the protocol asks.
-        requested = params.get("protocolVersion")
-        negotiated = requested if requested in {"2024-11-05", "2025-03-26", "2025-06-18"} else "2025-06-18"
-        _response(
-            rid,
-            {
-                "protocolVersion": negotiated,
-                "capabilities": {"tools": {"listChanged": False}, "resources": {"listChanged": False, "subscribe": False}, "prompts": {"listChanged": False}},
-                "serverInfo": {"name": SERVER_NAME, "version": SERVER_VERSION},
-                "instructions": (
-                    "Makes, formats, analyzes and exports native GraphPad Prism graphs with the Prism installed on this "
-                    "computer, hidden. Call prism_manual(topic='overview') first. Usual order: list_graph_types, create_graph, "
-                    "look at the preview, format_graph for colors, fonts, axes and annotations, edit_dialog for any other "
-                    "Prism option, add_analysis for statistics, create_layout for multi-panel figures. When copying an existing figure, check each round with compare_figure. Before a figure is finished, call check_figure and mend what it finds. "
-                    "After add_analysis, show its report (methods, results, legend) in the configured language(s), following "
-                    "prism_manual(topic='reporting'). Show the user each finished picture: when a result has a show_user line, copy it (a Markdown image "
-                    "with the full path) into your reply unchanged; many clients display it even when you cannot see images. Calls take 3-30 s." + ps.note()
-                ),
-            },
-        )
-        return
-    if method == "notifications/cancelled":
-        # A call Prism is already working on is finished, but not answered.
-        _CANCELLED.add(params.get("requestId"))
-        return
-    if method.startswith("notifications/"):
-        return
-    if method == "ping":
-        _response(rid, {})
-        return
-    if method == "tools/list":
-        _response(rid, {"tools": TOOLS})
-        return
-    if method == "tools/call":
-        name = params.get("name")
-        arguments = params.get("arguments") or {}
-        if not isinstance(arguments, dict):
-            _error(rid, -32602, "tools/call arguments must be an object")
-            return
-        tool = next((t for t in TOOLS if t["name"] == name), None)
-        missing = [k for k in (tool or {}).get("inputSchema", {}).get("required", []) if arguments.get(k) in (None, "")]
-        if missing:
-            text = f"{name} needs the argument(s) {missing}. See prism_manual(topic='overview')."
-            _response(rid, {"content": [{"type": "text", "text": text}], "isError": True})
-            return
-        if tool is None:
-            _response(
-                rid,
-                {"content": [{"type": "text", "text": f"Unknown tool: {name}"}], "isError": True},
-            )
-            return
-        if rid is None:
-            # Notification with no id cannot return a result.
-            return
-        _CALLS.put((rid, str(name), arguments, (params.get("_meta") or {}).get("progressToken")))
-        return
-    if method == "resources/list":
-        _response(rid, {"resources": [
-            {"uri": f"prism://manual/{t}", "name": f"Prism tools manual: {t}", "mimeType": "text/markdown"} for t in MANUAL_TOPICS
-        ]})
-        return
-    if method == "resources/read":
-        uri = str(params.get("uri") or "")
-        topic = uri.rsplit("/", 1)[-1]
-        if topic not in MANUAL_TOPICS:
-            _error(rid, -32002, f"Resource not found: {uri}")
-            return
-        _response(rid, {"contents": [{"uri": uri, "mimeType": "text/markdown", "text": _manual(topic)}]})
-        return
-    if method == "resources/templates/list":
-        _response(rid, {"resourceTemplates": []})
-        return
-    if method == "prompts/list":
-        _response(rid, {"prompts": [{"name": n, "title": t, "description": d} for n, (t, d, _) in PROMPTS.items()]})
-        return
-    if method == "prompts/get":
-        if params.get("name") not in PROMPTS:
-            _error(rid, -32602, f"Unknown prompt: {params.get('name')}")
-            return
-        _, about, text = PROMPTS[params["name"]]
-        _response(rid, {"description": about, "messages": [{"role": "user", "content": {"type": "text", "text": text}}]})
-        return
-    if rid is not None:
-        _error(rid, -32601, f"Method not found: {method}")
-
-
-def main() -> int:
+def main(argv: "Sequence[str] | None" = None) -> int:
     try:
         sys.stdout.reconfigure(encoding="utf-8", newline="\n")
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
-    sys.stderr.write(f"[{SERVER_NAME}] ready\n")
-    sys.stderr.flush()
-    worker = threading.Thread(target=_work, daemon=True)
-    worker.start()
-    for raw in sys.stdin.buffer:
-        line = raw.decode("utf-8", errors="replace").strip()
-        if not line:
-            continue
-        try:
-            message = json.loads(line)
-        except json.JSONDecodeError:
-            sys.stderr.write(f"invalid JSON: {line[:200]}\n")
-            sys.stderr.flush()
-            continue
-        if isinstance(message, list):
-            # JSON-RPC batch (uncommon for MCP stdio, but harmless to support).
-            for item in message:
-                if isinstance(item, dict):
-                    _handle(item)
-        elif isinstance(message, dict):
-            _handle(message)
-    _CALLS.put(None)  # input closed: finish what was asked, then stop
-    worker.join()
-    return 0
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog=(
+            "examples:\n"
+            "  prism_cli.py tools\n"
+            "  prism_cli.py schema create_graph\n"
+            "  prism_cli.py manual overview\n"
+            "  prism_cli.py prism_status\n"
+            "  prism_cli.py list_graph_types --args '{\"table_type\": \"XY\"}'\n"
+            "  prism_cli.py create_graph --args @data.json\n"
+        ),
+    )
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("tools", help="list all tools and their descriptions")
+    p_schema = sub.add_parser("schema", help="print the input schema of a tool (or of all)")
+    p_schema.add_argument("tool", nargs="?")
+    p_manual = sub.add_parser("manual", help="print an operating-manual topic as Markdown")
+    p_manual.add_argument("topic", nargs="?", default="overview", choices=[*MANUAL_TOPICS, "all"])
+    for t in TOOLS:
+        p = sub.add_parser(t["name"], help=t["description"].split(". ")[0][:110])
+        p.add_argument("--args", help="JSON object of arguments, or @path to a JSON file")
+        p.add_argument("--args-file", help="path to a JSON file with the arguments")
+    a = parser.parse_args(argv)
+    try:
+        if a.command == "tools":
+            _emit({"ok": True, "tools": [{"name": t["name"], "description": t["description"]} for t in TOOLS]})
+            return 0
+        if a.command == "schema":
+            if a.tool:
+                t = next((x for x in TOOLS if x["name"] == a.tool), None)
+                if t is None:
+                    raise CLIError(f"Unknown tool {a.tool!r}. Run 'tools' to list them.")
+                _emit({"ok": True, "tool": a.tool, "schema": t.get("inputSchema", {})})
+            else:
+                _emit({"ok": True, "schemas": {t["name"]: t.get("inputSchema", {}) for t in TOOLS}})
+            return 0
+        if a.command == "manual":
+            sys.stdout.write(_manual(a.topic) + "\n")
+            return 0
+        args = _arguments(a)
+        _validate(a.command, args)
+        out = _run(a.command, args)
+        _emit(out)
+        return 0 if out["ok"] else 2
+    except CLIError as exc:
+        sys.stderr.write(f"prism_cli: {exc}\n")
+        _emit({"ok": False, "error": str(exc)})
+        return 2
+    except Exception as exc:
+        sys.stderr.write(traceback.format_exc())
+        _emit({"ok": False, "error": f"{type(exc).__name__}: {exc}"})
+        return 2
 
 
 if __name__ == "__main__":

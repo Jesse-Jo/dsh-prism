@@ -18,7 +18,7 @@ instead; an argument always comes before a setting. So **leave these arguments o
 | `programs` | older setting, still read: file type to full path of an .exe, `{"pdf": "C:/.../Acrobat.exe"}` | what Windows uses |
 
 `prism_settings()` shows them, `prism_settings(png_dpi=null)` sets one back, `prism_settings(reset=true)` all. The answer names the
-file they are in. In DeepSeek Harness the user can also change them on the page of the plugin.
+file they are in.
 
 Cleaning (`keep_days`) runs at most once a day in the background, and only on folders the tools named themselves
 (`20261217_021446_c303d2`) directly in the output folder or `renders`; a folder with any file changed since is kept. They go
