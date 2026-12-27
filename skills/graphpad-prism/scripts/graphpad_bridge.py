@@ -40,10 +40,9 @@ from prism_lock import prism_lock
 VERSION = "0.7.4"
 
 ROOT = Path(__file__).resolve().parent
-# Relative paths from the MCP tools resolve against this directory.  The DSH
-# bundle sets GP_WORKSPACE to the user's workspace; standalone use defaults to
-# the directory that contains graphpad-lab.
-WORKSPACE = Path(os.environ.get("GP_WORKSPACE") or ROOT.parent).expanduser().resolve()
+# Relative paths in CLI arguments resolve against the agent's working directory;
+# GP_WORKSPACE overrides it.
+WORKSPACE = Path(os.environ.get("GP_WORKSPACE") or Path.cwd()).expanduser().resolve()
 GALLERY_DIR = ROOT / "gallery"
 TEMPLATE_DIR = ROOT / "templates"
 RENDERS_DIR = ROOT / "renders"
@@ -1379,7 +1378,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     p_list = sub.add_parser("list", help="list available Prism graph templates")
     p_list.add_argument("--type", help="filter by Prism table type (OneWay, XY, TwoWay, ...)")
     p_list.add_argument("--query", help="substring search in id/title/notes")
-    p_list.add_argument("--custom-only", action="store_true", help="only templates under graphpad-lab/templates")
+    p_list.add_argument("--custom-only", action="store_true", help="only the bundled templates")
     p_list.add_argument("--json", action="store_true")
     p_list.set_defaults(func=_cmd_list)
 

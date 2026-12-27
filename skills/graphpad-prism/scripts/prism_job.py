@@ -1,6 +1,6 @@
 """Tie hidden Prism processes to this one.
 
-If the MCP server is killed while a hidden Prism is running, nobody could see
+If the CLI process is killed while a hidden Prism is running, nobody could see
 or close that Prism, and it would block every later call.  Processes added to
 this job object are ended by Windows when our process ends.
 """
